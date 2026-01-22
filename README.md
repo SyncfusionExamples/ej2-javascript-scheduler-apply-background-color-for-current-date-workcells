@@ -4,8 +4,8 @@ This project is a skeleton application used to create [Essential JS 2](https://w
 
 The application contains Essential JS 2 button component for preview and all common settings are preconfigured.
 
-# Project prerequisites
-Make sure that you have the compatible versions of Visual Studio Code installed on your machine before starting to work on this project. It is also recommended to have a basic understanding of HTML, JavaScript, and the Syncfusion EJ2 components so you can easily explore and modify the sample if needed.
+# Project overview
+This example provides a demonstration of how to apply a background color specifically to the workcells corresponding to the current date within the EJ2 JavaScript framework. The implementation showcases the process of customizing the appearance of the workcells to visually distinguish the current date from others in a calendar.
 
 ## Installing
 
