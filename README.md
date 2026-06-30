@@ -1,8 +1,6 @@
 # Essential JS 2 Scheduler - Apply Background Color for Current Date Workcells
 
-## Project Description
-
-This project is a skeleton application used to create Essential JS 2 web application showcasing how to apply custom background colors to the current date workcells in the Scheduler component. The application contains Essential JS 2 Scheduler component for preview and all common settings are preconfigured, providing an excellent starting point for JavaScript developers building interactive scheduling applications.
+This project is a skeleton application built with Essential JS 2 that showcases how to apply custom background colors to the current date workcells in the [JavaScript Scheduler](https://www.syncfusion.com/javascript-ui-controls/js-scheduler). It provides a preconfigured setup with common settings, offering a quick start for developers to build interactive scheduling applications with the JavaScript Scheduler component.
 
 ## Features
 
@@ -20,8 +18,6 @@ Before you begin, ensure you have the following installed on your system:
 
 - Node.js (version 10 or higher)
 - npm (Node Package Manager)
-- A modern web browser (Chrome, Firefox, Safari, or Edge)
-- Basic knowledge of JavaScript and HTML
 
 ## Installation
 
